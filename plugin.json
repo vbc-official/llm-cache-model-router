@@ -1,0 +1,22 @@
+{
+  "name": "llm-cache-model-router",
+  "version": "1.0.0",
+  "description": "Save 60-85% LLM API spend via tiered model routing and prompt cache ordering. | Tiết kiệm 60-85% chi phí LLM API với định tuyến model phân tầng và Prompt Cache.",
+  "author": {
+    "name": "VBC"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/vbc-official/llm-cache-model-router",
+  "keywords": [
+    "llm-routing",
+    "prompt-caching",
+    "finops",
+    "cost-optimization",
+    "model-router",
+    "claude",
+    "gemini"
+  ],
+  "skills": [
+    "./skills/llm-cache-model-router"
+  ]
+}

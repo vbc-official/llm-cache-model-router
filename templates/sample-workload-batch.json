@@ -1,0 +1,71 @@
+{
+  "batch_name": "weekly-engineering-and-ops-batch",
+  "baseline_model": "pro/opus",
+  "cache_hit_rate": 0.9,
+  "tasks": [
+    {
+      "id": "T-001",
+      "task": "Extract order ID, SKU, and total VND from 500 raw JSON webhook payloads and format as CSV",
+      "input_tokens": 12000,
+      "output_tokens": 1500,
+      "cacheable_ratio": 0.8,
+      "files_touched": 1
+    },
+    {
+      "id": "T-002",
+      "task": "Generate boilerplate TypeScript interfaces and JSDoc comments for 12 DTO schemas",
+      "input_tokens": 8500,
+      "output_tokens": 2200,
+      "cacheable_ratio": 0.75,
+      "files_touched": 2
+    },
+    {
+      "id": "T-003",
+      "task": "Normalize Vietnamese address strings and classify support tickets into 5 billing categories",
+      "input_tokens": 15000,
+      "output_tokens": 1800,
+      "cacheable_ratio": 0.85,
+      "files_touched": 0
+    },
+    {
+      "id": "T-004",
+      "task": "Implement pagination middleware and unit tests for the Express orders controller",
+      "input_tokens": 18000,
+      "output_tokens": 3200,
+      "cacheable_ratio": 0.78,
+      "files_touched": 3
+    },
+    {
+      "id": "T-005",
+      "task": "Debug React hydration mismatch and fix Tailwind responsive grid layout in checkout page",
+      "input_tokens": 14000,
+      "output_tokens": 2400,
+      "cacheable_ratio": 0.75,
+      "files_touched": 2
+    },
+    {
+      "id": "T-006",
+      "task": "Design multi-region distributed architecture for idempotent payment ledger with formal concurrency proof and security threat model across 14 microservices",
+      "input_tokens": 42000,
+      "output_tokens": 6500,
+      "cacheable_ratio": 0.82,
+      "files_touched": 14
+    },
+    {
+      "id": "T-007",
+      "task": "Audit OAuth2 PKCE and cryptographic HMAC-SHA256 webhook signature verification across auth gateway and multi-file token store",
+      "input_tokens": 36000,
+      "output_tokens": 4800,
+      "cacheable_ratio": 0.8,
+      "files_touched": 8
+    },
+    {
+      "id": "T-008",
+      "task": "Format SQL migration changelog into release notes markdown",
+      "input_tokens": 6000,
+      "output_tokens": 900,
+      "cacheable_ratio": 0.85,
+      "files_touched": 1
+    }
+  ]
+}

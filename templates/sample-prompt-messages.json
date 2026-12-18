@@ -1,0 +1,27 @@
+{
+  "workload_name": "sample-ecommerce-support-and-engineering",
+  "messages": [
+    {
+      "role": "system",
+      "name": "session_header",
+      "content": "Request Timestamp: 2026-12-18T03:26:02Z | Session ID: sess_9f8a7b6c5d4e | Trace UUID: 550e8400-e29b-41d4-a716-446655440000\nCurrent User: {{user_name}} (tier={{user_plan}}, locale=vi-VN)"
+    },
+    {
+      "role": "system",
+      "name": "core_policy_and_tools",
+      "cache_control": { "type": "ephemeral" },
+      "content": "You are an enterprise engineering and support assistant. Follow strict JSON output schemas, verify all security invariants, and cite exact file paths when reviewing code. Available tools: search_docs, query_orders, run_linter, inspect_schema."
+    },
+    {
+      "role": "user",
+      "name": "api_reference_docs",
+      "cache_control": { "type": "ephemeral" },
+      "content": "### Static API Reference Manual v4.2\n1. Authentication uses HMAC-SHA256 bearer tokens rotated every 24h.\n2. Rate limits: 1200 req/min per tenant.\n3. Order state machine: pending -> paid -> fulfilled -> settled | refunded.\n4. Webhook retries use exponential backoff (2s, 4s, 8s, 16s, 32s)."
+    },
+    {
+      "role": "user",
+      "name": "dynamic_user_query",
+      "content": "Please check why order #ORD-2026-8841 is stuck in fulfilled state and summarize the webhook retry policy."
+    }
+  ]
+}
